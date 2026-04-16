@@ -1,0 +1,68 @@
+
+# =========================
+# Python cache files
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Streamlit cache
+# =========================
+.streamlit/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Data files (IMPORTANT)
+# Keep raw & processed local
+# =========================
+data/raw/
+data/processed/
+
+# =========================
+# Model files (if any in future)
+# =========================
+*.pkl
+*.joblib
+*.h5
+
+# =========================
+# IDE files
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Output / temp files
+# =========================
+outputs/
+temp/
+tmp/
